@@ -183,16 +183,6 @@ def neuroscan():
     card("neuroscan", "Computer vision", "NeuroScan AI", ["Full-stack scan reader, stress-tested on data", "from places the model had never seen."], b)
 
 
-def two_bars(rows, note):
-    b = []
-    for i, (label, shown, share, key) in enumerate(rows):
-        y = 124 + i * 40
-        b += [text(20, y, label, 14), (marked(2.6 + i, 386, y, shown, 14, anchor="end", length=.4) if key else
-              fade(1.6 + i, text(388, y, shown, 14, "ink", 700, "end"))),
-              bar(20, y + 8, 370, 9), grow(.8 + i, 20, y + 8, 370 * share, 9, "key" if key else "mute")]
-    return b + [text(20, 214, note, 12.5, "soft")]
-
-
 def fed_derma():
     b, sx, sy = [], 304, 152
     for i, y in enumerate((112, 128, 144, 160, 176, 192)):
@@ -224,7 +214,3 @@ if __name__ == "__main__":
     neuroscan()
     fed_derma()
     summaries()
-    card("fake-news", "Search and ranking", "Fake News Detector", ["Finds the fact check that matches a claim,", "among 37,264 published ones."],
-         two_bars((("Keyword search", "73%", .73, False), ("My search", "88%", .88, True)), "Right fact check ranked first, 209 test tweets"))
-    card("fl-dermabench", "Federated learning, team of four", "FL-DermaBench", ["Compares ways to train across hospitals that", "are slow and see different patients."],
-         two_bars((("FedAvg", "0.862", .862, False), ("FedProx", "0.919", .919, True)), "AUC with very different data and 80% slow hospitals"))

@@ -1,4 +1,4 @@
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/hero.jpg"><img src="assets/hero.webp" width="100%" alt="Hardik Chauhan. Builds AI. Breaks it. Fixes it."></picture>
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/banner.jpg"><img src="assets/banner.webp" width="100%" alt="Hardik Chauhan. I build AI, then find out if it really works. Sunrise over misty mountain ridges."></picture>
 
 ### AI and software engineer in the making. I build AI systems, try to prove them wrong, then fix what breaks.
 
@@ -29,4 +29,4 @@ Final-year B.Tech in Computer Science (AI & ML) at UPES, graduating in 2027. **O
 | **Shipping** | Docker, GitHub Actions, ONNX, React, automated tests |
 | **Proof** | Unseen test sets, leakage checks, shortcut tests, confidence intervals |
 
-<sub>Every number comes from a saved result in its repository, along with the known limits. The health projects are research demos, not medical devices. I built most of these with help from Claude, an AI assistant. The panels and the 3D banner are made with code, in <a href="assets">assets</a>.</sub>
+<sub>Every number comes from a saved result in its repository, along with the known limits. The health projects are research demos, not medical devices. I built most of these with help from Claude, an AI assistant. The panels and the banner are made with code, in <a href="assets">assets</a>.</sub>

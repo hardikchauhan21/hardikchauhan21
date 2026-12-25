@@ -1,0 +1,2 @@
+g.fillStyle='rgba(255,250,244,.96)';g.textAlign='right';g.font=`500 ${H*.092}px HG`;g.letterSpacing='-0.01em';g.shadowColor='rgba(10,14,30,.35)';g.shadowBlur=H*.05;
+g.fillText('I build AI, then find out if it really works.',W*.955,H*.24);

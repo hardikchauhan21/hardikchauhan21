@@ -1,0 +1,41 @@
+<style>body{margin:0;background:#000}</style><script>
+const FS=`#version 300 es
+precision highp float;out vec4 o;uniform vec2 R;uniform float T,SX,DR,GR;
+float h1(float n){return fract(sin(n*127.1)*43758.5453);}
+float h2(vec2 p){p=fract(p*vec2(123.34,456.21));p+=dot(p,p+45.32);return fract(p.x*p.y);}
+float n1(float x){float i=floor(x),f=fract(x);f=f*f*f*(f*(f*6.-15.)+10.);return mix(h1(i),h1(i+1.),f);}
+float n2(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(h2(i),h2(i+vec2(1,0)),f.x),mix(h2(i+vec2(0,1)),h2(i+vec2(1,1)),f.x),f.y);}
+float f2(vec2 p){float a=.5,s=0.;for(int i=0;i<6;i++){s+=a*n2(p);p=mat2(1.6,1.2,-1.2,1.6)*p;a*=.5;}return s;}
+float ridge(float x,float sd,float rough){float a=.5,s=0.,f=1.;for(int i=0;i<9;i++){float n=n1(x*f+sd*17.3+float(i)*9.1);n=1.-abs(2.*n-1.);s+=a*mix(n,n*n,.5);f*=2.03;a*=rough;}return s;}
+void main(){vec2 uv=gl_FragCoord.xy/R;float asp=R.x/R.y;vec2 p=vec2(uv.x*asp,uv.y);float W=6.28318*T;
+ vec2 sun=vec2(SX*asp,.50);float d=length((p-sun)*vec2(1.,1.15));
+ vec3 top=vec3(.075,.105,.19),mid=vec3(.36,.30,.42),low=vec3(.95,.60,.42),gold=vec3(1.,.80,.55);
+ vec3 c=mix(low,mid,smoothstep(.42,.74,uv.y));c=mix(c,top,smoothstep(.62,1.06,uv.y));
+ c=mix(c,c*vec3(.60,.62,.80),smoothstep(.2,2.6,abs(p.x-sun.x)));
+ c+=gold*.45*exp(-d*2.6)+gold*.30*exp(-d*9.);
+ float cl=f2(vec2(p.x*1.1+cos(W)*.10,p.y*7.+sin(W)*.06)+3.);float cb=smoothstep(.50,.80,cl)*smoothstep(.55,.72,uv.y)*(1.-smoothstep(.85,1.05,uv.y));
+ c=mix(c,mix(vec3(.62,.36,.40),vec3(1.,.72,.52),exp(-d*1.4)),cb*.55);
+ c=mix(c,vec3(3.2,2.9,2.3),smoothstep(.052,.047,length(p-sun))*.96);
+ vec2 p0=p;for(int i=0;i<7;i++){float k=float(i)/6.;p=p0;p.x+=DR*sin(W)*(.01+.05*k*k);
+  float base=mix(.46,-.02,pow(k,.95)),amp=mix(.20,.26,k),fr=mix(1.25,.85,k);
+  float y=base+amp*(ridge(p.x*fr+k*5.3+2.7,float(i)+3.,.47)-.42);
+  if(i>=5){float tr=n1(p.x*mix(95.,60.,k-.8)+float(i)*7.);float tt=abs(fract(p.x*mix(62.,38.,float(i-5)))-.5)*2.;float hgt=h1(floor(p.x*mix(62.,38.,float(i-5)))+float(i)*31.);y+=(1.-tt)*mix(.012,.030,float(i-5))*(.35+hgt)+tr*.004;}
+  float a=smoothstep(-1.2/R.y,1.2/R.y,y-uv.y);
+  vec3 far=mix(vec3(.80,.52,.45),vec3(.42,.34,.46),smoothstep(.0,1.7,abs(p.x-sun.x)));
+  vec3 near=vec3(.028,.040,.072);vec3 m=mix(far,near,pow(k,.62));
+  float dep=(y-uv.y);
+  float lit=ridge(p.x*fr*3.+uv.y*4.,float(i)+20.,.55);m*=.95+.09*lit*(1.-k);
+  m+=gold*.16*exp(-dep*38.)*exp(-abs(p.x-sun.x)*1.1)*(1.-k*.75);
+  vec3 fog=mix(vec3(.96,.66,.50),vec3(.40,.36,.50),smoothstep(0.,1.9,abs(p.x-sun.x)));fog=mix(fog,vec3(.16,.18,.27),k*.75);
+  float mist=f2(vec2(p.x*1.6+float(i)*4.+cos(W+float(i))*.30,uv.y*5.+sin(W+float(i))*.10));
+  float fa=smoothstep(.0,.20,dep)*(1.-k*.45)*(.25+1.15*mist);
+  m=mix(m,fog,clamp(fa,0.,.88));c=mix(c,m,a);}
+ c+=gold*.10*exp(-d*1.5);
+ float v=1.-.30*pow(length((uv-.5)*vec2(1.,.9))*1.25,2.6);c*=v;
+ c=c/(1.+max(vec3(0.),c-.8)*.35);c=clamp(c,0.,1.);c=pow(c,vec3(1.06));c=mix(c,c*c*(3.-2.*c),.35);
+ c+=(h2(gl_FragCoord.xy+floor(T*997.)*0.)-.5)*.018*GR;o=vec4(c,1.);}`;
+let gl,pr;window.init=(w,h,sx,dr)=>{const c=document.createElement('canvas');c.width=w;c.height=h;window.cv=c;gl=c.getContext('webgl2',{preserveDrawingBuffer:true});pr=gl.createProgram();
+for(const[t,s]of[[gl.VERTEX_SHADER,'#version 300 es\nin vec2 a;void main(){gl_Position=vec4(a,0,1);}'],[gl.FRAGMENT_SHADER,FS]]){const x=gl.createShader(t);gl.shaderSource(x,s);gl.compileShader(x);if(!gl.getShaderParameter(x,gl.COMPILE_STATUS))console.log(gl.getShaderInfoLog(x));gl.attachShader(pr,x)}
+gl.linkProgram(pr);gl.useProgram(pr);gl.bindBuffer(gl.ARRAY_BUFFER,gl.createBuffer());gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,3,-1,-1,3]),gl.STATIC_DRAW);gl.enableVertexAttribArray(0);gl.vertexAttribPointer(0,2,gl.FLOAT,false,0,0);gl.viewport(0,0,w,h);gl.uniform2f(gl.getUniformLocation(pr,'R'),w,h);gl.uniform1f(gl.getUniformLocation(pr,'SX'),sx);gl.uniform1f(gl.getUniformLocation(pr,'DR'),dr);gl.uniform1f(gl.getUniformLocation(pr,'GR'),1-dr)};
+window.draw=(t,txt)=>{gl.uniform1f(gl.getUniformLocation(pr,'T'),t);gl.drawArrays(gl.TRIANGLES,0,3);const q=document.createElement('canvas');q.width=cv.width;q.height=cv.height;const g=q.getContext('2d');g.drawImage(cv,0,0);(new Function('g','W','H',txt))(g,q.width,q.height);return q.toDataURL('image/jpeg',.95)};
+</script>

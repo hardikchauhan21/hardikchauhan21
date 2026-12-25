@@ -1,0 +1,2 @@
+g.fillStyle='rgba(255,250,244,.97)';g.textAlign='left';g.font=`500 ${H*.15}px HG`;g.letterSpacing='-0.025em';g.shadowColor='rgba(10,14,30,.35)';g.shadowBlur=H*.05;
+g.fillText('Hardik Chauhan',W*.055,H*.27);g.font=`500 ${H*.054}px HG`;g.letterSpacing='0em';g.fillStyle='rgba(255,250,244,.9)';g.fillText('I build AI, then find out if it really works.',W*.058,H*.375);

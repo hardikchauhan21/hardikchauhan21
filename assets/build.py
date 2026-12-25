@@ -17,8 +17,8 @@ from fontTools.ttLib import TTFont
 from fontTools.varLib.instancer import instantiateVariableFont
 
 OUT = Path(__file__).parent
-COLORS = dict(ink="#f4f5f7", soft="#a7afbb", mute="#66707e", track="#262d38", line="#2d3541", paper="#0b0e14", bad="#ff5a5a", key="#ffd83d")
-MARK, ON_MARK = "#ffd83d", "#0b0e14"
+COLORS = dict(ink="#f4f5f7", soft="#b7b2c4", mute="#7f7b93", track="#2c2a3c", line="#343147", paper="#12111c", bad="#ff6b6b", key="#ffb27a")
+MARK, ON_MARK = "#ffb27a", "#12111c"
 LOOP = 12  # seconds
 fonts, count, css = {}, 0, []
 

@@ -6,6 +6,12 @@ Final-year B.Tech in Computer Science (AI & ML) at UPES, graduating in 2027. **O
 
 **[Portfolio](https://hardik-portfolio-cyan.vercel.app)** &nbsp;·&nbsp; **[LinkedIn](https://www.linkedin.com/in/hardik-chauhan21/)** &nbsp;·&nbsp; **[LeetCode](https://leetcode.com/u/hxrdikchauhan/)** &nbsp;·&nbsp; **[Email](mailto:hardikrana2105@gmail.com)**
 
+## My portfolio is a world you can break
+
+<a href="https://hardik-portfolio-cyan.vercel.app"><img src="assets/portfolio.jpg" width="100%" alt="A floating island made of blocks, shown in autumn, spring, snow and at night."></a>
+
+Click a block to break it, press Fix to bring it back, or grow a new island. **[Open it](https://hardik-portfolio-cyan.vercel.app)** or **[read the code](https://github.com/hardikchauhan21/Hardik-Portfolio)**.
+
 ## Selected work
 
 <a href="https://github.com/hardikchauhan21/prior-auth-agent"><img src="assets/prior-auth.svg" width="100%" alt="Prior Authorization Agent, an LLM agent. It quotes evidence, code verifies it, and a person decides. 33 of 40 hard synthetic cases right, against 24 for the same model with one prompt."></a>

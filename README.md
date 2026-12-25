@@ -1,77 +1,36 @@
-<!-- ===================== PROFILE TITLE ===================== -->
+# Hardik Chauhan
 
-<h1 align="center">Hardik Chauhan</h1>
-<p align="center">
-  <b>AI / ML Enthusiast • Developer • CSE (AIML) • Seeking Internships</b>
-</p>
+Final-year B.Tech student in Computer Science (AI & ML) at UPES Dehradun, graduating in 2027. I build AI systems for healthcare and other areas, and I test whether their good scores are real.
 
-<p align="center">────────── ✦ ──────────</p>
+[Portfolio](https://hardik-portfolio-cyan.vercel.app) · [LinkedIn](https://www.linkedin.com/in/hardik-chauhan21/) · [LeetCode](https://leetcode.com/u/hxrdikchauhan/)
 
-<!-- ===================== ABOUT ===================== -->
+**Open to AI/ML engineer and software engineer roles.**
 
-## 🧑‍💻 About Me
+## Main projects
 
-✨ **Hi, I’m Hardik Chauhan** — a Computer Science & Engineering (AIML) undergraduate passionate about building intelligent, real-world systems and actively seeking internship opportunities in AI/ML and software development.
+| Project | What it does | What the tests showed |
+| --- | --- | --- |
+| [Prior Authorization Agent](https://github.com/hardikchauhan21/prior-auth-agent) | An LLM agent finds proof in patient notes for an insurance request. Code checks each quote, and a person decides. | 33 of 40 hard synthetic cases right, against 24 for the same model with one prompt |
+| [MedCite](https://github.com/hardikchauhan21/medcite) | Answers health questions from NIH, CDC and FDA pages, and checks every sentence against its source. | On 100 unseen questions: 21 correct, 19 partly correct, 3 wrong, 57 refused (graded by an AI) |
+| [NeuroScan AI](https://github.com/hardikchauhan21/Neuro-Scan-Ai-) | Screens brain MRI and breast ultrasound for tumors, with an outline and a heatmap. | The first model said "tumor" on 94% of brain scans even with the tumor covered. Now it is 11% |
 
-- 🎓 Pursuing **B.Tech in Computer Science & Engineering (AIML)**  
-- 🤖 Strong interest in **Artificial Intelligence, Machine Learning, and Data Structures**  
-- 🧠 Analytical problem-solver with a practical, application-first mindset  
-- 🛠 Focused on writing **clean, scalable, and maintainable code**
+## Research
 
-> *Build. Break. Learn. Repeat.*
+| Project | Main finding |
+| --- | --- |
+| [fed-derma](https://github.com/hardikchauhan21/fed-derma) | In a common federated skin-image benchmark, 66% of test images show a lesion that is also in training. I made a clean split and measured the methods again. |
+| [FL-DermaBench](https://github.com/hardikchauhan21/FL-DermaBench) (team of four) | With very different hospitals and many slow ones, FedProx reached 0.919 AUC and FedAvg 0.862. |
+| [Clinical summarization](https://github.com/hardikchauhan21/bhc-summarization) | Between three small local LLMs, the ROUGE ranking was mostly about the length of the summary. |
 
-<p align="center">────────── ✦ ──────────</p>
+## More projects
 
-<!-- ===================== INTERESTS ===================== -->
+- [FactLens](https://github.com/hardikchauhan21/Factlens): checks a health claim against studies on PubMed
+- [AI Image Detector](https://github.com/hardikchauhan21/deepfake-detector): estimates whether a picture is AI-generated, tested on newer generators
+- [Fake News Detector](https://github.com/hardikchauhan21/fake-news-detector): finds published fact checks and scores the wording of a headline
+- [DocQA-RAG](https://github.com/hardikchauhan21/DocQA-RAG): asks questions about your own PDFs, with page citations
 
-## 🔍 Areas of Interest
+## Tools I use
 
-- 🤖 Machine Learning & Deep Learning  
-- 🗣️ Natural Language Processing (NLP)  
-- 👁️ Computer Vision  
-- 🧩 Data Structures & Algorithms  
-- ⚙️ Backend Development & System Design  
+Python · PyTorch · scikit-learn · Hugging Face Transformers · FastAPI · SQLite · React · Docker · GitHub Actions
 
-<p align="center">────────── ✦ ──────────</p>
-
-<!-- ===================== SKILLS ===================== -->
-
-## 🛠 Languages & Tools
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,java,c,cpp,tensorflow,pytorch,sklearn,numpy,pandas,mysql,mongodb,postgres,docker,kubernetes,linux,git,github&theme=dark" />
-</p>
-
-<p align="center">────────── ✦ ──────────</p>
-
-<!-- ===================== CURRENT WORK ===================== -->
-
-## ⚡ What I’m Currently Working On
-
-- 🚀 Building **end-to-end ML & DL projects** using real-world datasets  
-- 🧠 Strengthening **DSA, problem-solving skills, and system design fundamentals**  
-- 📊 Exploring **research-oriented AI problems** through experimentation and implementation  
-
-<p align="center">────────── ✦ ──────────</p>
-
-
-
-<!-- ===================== CONNECT ===================== -->
-
-## 🌐 Connect With Me
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME/" target="_blank">
-    <img src="https://skillicons.dev/icons?i=linkedin&theme=dark" />
-  </a>
-  <a href="https://www.instagram.com/YOUR_INSTAGRAM_USERNAME/" target="_blank">
-    <img src="https://skillicons.dev/icons?i=instagram&theme=dark" />
-  </a>
-  <a href="mailto:your.email@example.com">
-    <img src="https://cdn.simpleicons.org/gmail/ffffff" height="48" />
-  </a>
-</p>
-
-<p align="center">
-  <sub>Open to internship opportunities — let’s connect and build something impactful.</sub>
-</p>
+The health projects are research demos and not medical devices. I built most of these projects with help from Claude, an AI assistant, and each README says so where it applies.

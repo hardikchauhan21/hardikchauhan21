@@ -1,6 +1,6 @@
 """Draws the animated pictures on the profile page.
 
-The 3D banner (hero.webp) is made by hero/. This file draws the project panels.
+The banner is made by banner/. This file draws the project panels.
 
     pip install fonttools uharfbuzz
     python assets/build.py HankenGrotesk[wght].ttf      # github.com/google/fonts, ofl/hankengrotesk
@@ -226,5 +226,5 @@ if __name__ == "__main__":
     summaries()
     card("fake-news", "Search and ranking", "Fake News Detector", ["Finds the fact check that matches a claim,", "among 37,264 published ones."],
          two_bars((("Keyword search", "73%", .73, False), ("My search", "88%", .88, True)), "Right fact check ranked first, 209 test tweets"))
-    card("image-detector", "Image forensics", "AI Image Detector", ["Spots generated pictures, and measures where", "that stops working on newer generators."],
-         two_bars((("First version", "0.48", .48, False), ("Now", "0.80", .80, True)), "AUC on 1,082 pictures. 0.5 is guessing"))
+    card("fl-dermabench", "Federated learning, team of four", "FL-DermaBench", ["Compares ways to train across hospitals that", "are slow and see different patients."],
+         two_bars((("FedAvg", "0.862", .862, False), ("FedProx", "0.919", .919, True)), "AUC with very different data and 80% slow hospitals"))

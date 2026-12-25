@@ -1,29 +1,32 @@
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg"><img src="assets/banner-light.svg" width="100%" alt="Hardik Chauhan. I build AI systems, then test whether their good scores are real. With the tumor covered, my first brain scan model still said tumor on 94% of scans. After retraining it is 11%."></picture>
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/hero.jpg"><img src="assets/hero.webp" width="100%" alt="Hardik Chauhan. Builds AI. Breaks it. Fixes it."></picture>
 
-**Open to AI/ML engineer and software engineer roles.** I am a final-year B.Tech student at UPES Dehradun, graduating in 2027.
+### AI and software engineer in the making. I build AI systems, try to prove them wrong, then fix what breaks.
 
-[Portfolio](https://hardik-portfolio-cyan.vercel.app) · [LinkedIn](https://www.linkedin.com/in/hardik-chauhan21/) · [LeetCode](https://leetcode.com/u/hxrdikchauhan/)
+Final-year B.Tech in Computer Science (AI & ML) at UPES, graduating in 2027. **Open to AI/ML and software engineering roles.**
 
-## Main projects
+**[Portfolio](https://hardik-portfolio-cyan.vercel.app)** &nbsp;·&nbsp; **[LinkedIn](https://www.linkedin.com/in/hardik-chauhan21/)** &nbsp;·&nbsp; **[LeetCode](https://leetcode.com/u/hxrdikchauhan/)** &nbsp;·&nbsp; **[Email](mailto:hardikrana2105@gmail.com)**
 
-Click a card to open its code, tests and known limits.
+## Selected work
 
-<a href="https://github.com/hardikchauhan21/prior-auth-agent"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/prior-auth-dark.svg"><img src="assets/prior-auth-light.svg" width="410" alt="Prior Authorization Agent. An LLM agent finds proof in patient notes, code checks each quote, and a person decides. 33 of 40 hard synthetic cases right, against 24 for the same model with one prompt."></picture></a>
-<a href="https://github.com/hardikchauhan21/medcite"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/medcite-dark.svg"><img src="assets/medcite-light.svg" width="410" alt="MedCite. Answers health questions from NIH, CDC and FDA pages, or refuses. On 100 unseen questions, graded by an AI: 21 correct, 19 partly correct, 3 wrong, 57 refused."></picture></a>
-<a href="https://github.com/hardikchauhan21/Neuro-Scan-Ai-"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/neuroscan-dark.svg"><img src="assets/neuroscan-light.svg" width="410" alt="NeuroScan AI. Screens brain MRI and breast ultrasound for tumors. Brain tumors found at new hospitals rose from 20% to 59% on contrast MRI and from 34% to 88% on FLAIR MRI."></picture></a>
-<a href="https://github.com/hardikchauhan21/fed-derma"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/fed-derma-dark.svg"><img src="assets/fed-derma-light.svg" width="410" alt="fed-derma. In a common skin-image benchmark, 66% of test images show a lesion that is also in training. I made a clean split and measured the methods again."></picture></a>
-<a href="https://github.com/hardikchauhan21/FL-DermaBench"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/fl-dermabench-dark.svg"><img src="assets/fl-dermabench-light.svg" width="410" alt="FL-DermaBench, built in a team of four. With very different hospitals and many slow ones, FedProx reached 0.919 AUC and FedAvg 0.862."></picture></a>
-<a href="https://github.com/hardikchauhan21/bhc-summarization"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/summaries-dark.svg"><img src="assets/summaries-light.svg" width="410" alt="Clinical summarization. Llama 3.2 3B led MedGemma 4B by 5.8 ROUGE-1 points as written, and was 1.1 points behind at the same length."></picture></a>
+<a href="https://github.com/hardikchauhan21/prior-auth-agent"><img src="assets/prior-auth.svg" width="100%" alt="Prior Authorization Agent, an LLM agent. It quotes evidence, code verifies it, and a person decides. 33 of 40 hard synthetic cases right, against 24 for the same model with one prompt."></a>
 
-## More projects
+<a href="https://github.com/hardikchauhan21/medcite"><img src="assets/medcite.svg" width="410" alt="MedCite, retrieval-augmented generation. Every sentence is checked against its source. On 100 unseen questions, graded by an AI: 21 correct, 19 partly correct, 3 wrong, 57 refused."></a>
+<a href="https://github.com/hardikchauhan21/Neuro-Scan-Ai-"><img src="assets/neuroscan.svg" width="410" alt="NeuroScan AI, computer vision. Brain tumors found at new hospitals rose from 20% to 59% on contrast MRI and from 34% to 88% on FLAIR MRI."></a>
+<a href="https://github.com/hardikchauhan21/fake-news-detector"><img src="assets/fake-news.svg" width="410" alt="Fake News Detector, search and ranking. The right fact check came first for 88% of 209 test tweets, against 73% for keyword search."></a>
+<a href="https://github.com/hardikchauhan21/deepfake-detector"><img src="assets/image-detector.svg" width="410" alt="AI Image Detector, image forensics. AUC on 1,082 pictures rose from 0.48 to 0.80."></a>
+<a href="https://github.com/hardikchauhan21/fed-derma"><img src="assets/fed-derma.svg" width="410" alt="fed-derma, federated learning. 66% of the usual test images show a lesion that is also in training, so I made a clean split."></a>
+<a href="https://github.com/hardikchauhan21/bhc-summarization"><img src="assets/summaries.svg" width="410" alt="Local LLM Benchmark. Llama 3.2 3B led MedGemma 4B by 5.8 ROUGE-1 points as written, and was 1.1 points behind at the same length."></a>
 
-- [FactLens](https://github.com/hardikchauhan21/Factlens): checks a health claim against studies on PubMed
-- [AI Image Detector](https://github.com/hardikchauhan21/deepfake-detector): estimates whether a picture is AI-generated, tested on newer generators
-- [Fake News Detector](https://github.com/hardikchauhan21/fake-news-detector): finds published fact checks and scores the wording of a headline
-- [DocQA-RAG](https://github.com/hardikchauhan21/DocQA-RAG): asks questions about your own PDFs, with page citations
+**Also:** [DocQA-RAG](https://github.com/hardikchauhan21/DocQA-RAG) answers questions about your PDFs with page citations. [FactLens](https://github.com/hardikchauhan21/Factlens) checks a claim against published studies. [FL-DermaBench](https://github.com/hardikchauhan21/FL-DermaBench) compares federated and central training, built in a team of four.
 
-## Tools I use
+## How I work
 
-Python · PyTorch · scikit-learn · Hugging Face Transformers · FastAPI · SQLite · React · Docker · GitHub Actions
+| | |
+|---|---|
+| **Agents and RAG** | Tool calling, hybrid search, reranking, checked citations, local models with Ollama |
+| **Machine learning** | PyTorch, scikit-learn, Transformers, computer vision, NLP, federated learning |
+| **Backend** | Python, FastAPI, Pydantic, SQL, SQLite, REST APIs, job queues, audit logs |
+| **Shipping** | Docker, GitHub Actions, ONNX, React, automated tests |
+| **Proof** | Unseen test sets, leakage checks, shortcut tests, confidence intervals |
 
-<sub>The health projects are research demos and not medical devices. I built most of these projects with help from Claude, an AI assistant, and each README says so where it applies.</sub>
+<sub>Every number comes from a saved result in its repository, along with the known limits. The health projects are research demos, not medical devices. I built most of these with help from Claude, an AI assistant. The panels and the 3D banner are made with code, in <a href="assets">assets</a>.</sub>
